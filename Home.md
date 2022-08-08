@@ -16,6 +16,7 @@ TODO / A réflechir :
   - Introduire de la faune terrestre.
   - Introduire de la flore terrestre et maritime.
   - Une espèce peut évoluer. (arbre d'évolution ?)
+  - Ajouter une interface graphique en OpenGL.
 
 Maintenant, il y a de la couleur.
 
