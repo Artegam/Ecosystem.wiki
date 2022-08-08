@@ -11,6 +11,10 @@ Règles :
   - un requin à une vision de 1 case.
   - un poisson à une vision de 2 cases.
 
+TODO / A reflechir :
+  - Introduire des cases de terre.
+  - Introduire de la faune terrestre.
+  - Une espèce peut évoluer. (arbre d'évolution ?)
 
 Maintenant, il y a de la couleur.
 
