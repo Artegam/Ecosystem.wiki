@@ -4,7 +4,7 @@ Règles :
 
   - Le monde est circulaire (ou spherique) si un animal arrive au bord du monde il réapparait sur le côté opposé.
   - Un poisson se reproduit à chaque tour après qu'il est adulte. (après 6 ou 9 tours).
-  - Un poisson, par défaut explore le monde.
+  - Un poisson, par défaut explore le monde une fois qu'il est adolescent.
   - Un poisson si il est menacé par un prédateur se rapprochera de ses semblables.
   - Un requin (prédateur) doit manger au moins un poisson tous les 5 tours pour vivre.
   - Un requin explore le monde par défaut et deviens agressif si il voit un poisson.
